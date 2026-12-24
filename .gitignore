@@ -1,0 +1,15 @@
+# Protect database credentials
+/config/database.php
+
+# Environment secrets
+.env
+.env.*
+
+# Uploaded user content
+/uploads/*
+!/uploads/.gitkeep
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
